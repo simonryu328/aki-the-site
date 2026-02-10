@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
 
 const TOP_ARTWORKS = [
   { src: "/artworks_for_inspiration/ufo.svg", alt: "UFO", width: 140, className: "top-24 left-[8%]" },
@@ -25,7 +25,7 @@ function FloatWrap({
   className: string;
   delay?: number;
   duration?: number;
-  scrollY: ReturnType<typeof useTransform>;
+  scrollY: MotionValue<number>;
 }) {
   return (
     <motion.div
@@ -56,7 +56,7 @@ function FloatWrapBottom({
   className: string;
   delay?: number;
   duration?: number;
-  scrollY: ReturnType<typeof useTransform>;
+  scrollY: MotionValue<number>;
 }) {
   return (
     <motion.div
@@ -83,8 +83,20 @@ export function FloatingArtworkTop() {
   return (
     <div className="fixed inset-0 pointer-events-none z-20" aria-hidden>
       {TOP_ARTWORKS.map((item, i) => (
-        <FloatWrap key={item.alt} className={`absolute ${item.className}`} delay={0.2 + i * 0.1} duration={2 + i * 0.2} scrollY={scrollY}>
-          <Image src={item.src} alt={item.alt} width={item.width} height={item.width} className="opacity-90 object-contain" />
+        <FloatWrap
+          key={item.alt}
+          className={`absolute ${item.className}`}
+          delay={0.2 + i * 0.1}
+          duration={2 + i * 0.2}
+          scrollY={scrollY}
+        >
+          <Image
+            src={item.src}
+            alt={item.alt}
+            width={item.width}
+            height={item.width}
+            className="opacity-90 object-contain"
+          />
         </FloatWrap>
       ))}
     </div>
@@ -98,8 +110,20 @@ export function FloatingArtworkBottom() {
   return (
     <div className="fixed inset-0 pointer-events-none z-20" aria-hidden>
       {BOTTOM_ARTWORKS.map((item, i) => (
-        <FloatWrapBottom key={item.alt} className={`absolute ${item.className}`} delay={0.3 + i * 0.1} duration={2.2 + i * 0.3} scrollY={scrollY}>
-          <Image src={item.src} alt={item.alt} width={item.width} height={item.width} className="opacity-90 object-contain" />
+        <FloatWrapBottom
+          key={item.alt}
+          className={`absolute ${item.className}`}
+          delay={0.3 + i * 0.1}
+          duration={2.2 + i * 0.3}
+          scrollY={scrollY}
+        >
+          <Image
+            src={item.src}
+            alt={item.alt}
+            width={item.width}
+            height={item.width}
+            className="opacity-90 object-contain"
+          />
         </FloatWrapBottom>
       ))}
     </div>

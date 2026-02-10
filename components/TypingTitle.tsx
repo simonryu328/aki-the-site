@@ -31,10 +31,10 @@ export default function TypingTitle() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/25 to-black/80" />
 
         <Image
-          src="/artworks_for_inspiration/planet.png"
+          src="/artworks_for_inspiration/planet_v2.png"
           alt=""
           fill
-          className="object-contain opacity-72 blur-[0.3px]"
+          className="object-contain opacity-60 blur-[0.3px]"
           priority
         />
       </div>
