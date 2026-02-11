@@ -16,8 +16,26 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aki - Your AI Companion",
-  description: "Aki is your always-on AI companion for focus, reflection, and daily life.",
+  title: "Aki",
+  description: "Your quiet companion in a noisy universe",
+  openGraph: {
+    title: "Aki",
+    description: "Your quiet companion in a noisy universe",
+    images: [
+      {
+        url: "/artworks_for_inspiration/spaceship_warp_travel.PNG",
+        width: 1200,
+        height: 630,
+        alt: "Spacewarp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Aki",
+    description: "Your quiet companion in a noisy universe",
+    images: ["/artworks_for_inspiration/spaceship_warp_travel.PNG"],
+  },
 };
 
 export default function RootLayout({
