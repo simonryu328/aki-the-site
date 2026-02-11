@@ -26,7 +26,7 @@ export default function TypingTitle() {
   return (
     <div className="relative">
       {/* Planet Background */}
-      <div className="absolute -left-24 -top-60 w-[120%] max-w-[800px] aspect-square pointer-events-none -z-10">
+      <div className="absolute -left-12 -top-28 sm:-left-16 sm:-top-40 md:-left-24 md:-top-60 w-[110%] sm:w-[120%] max-w-[800px] aspect-square pointer-events-none -z-10">
         {/* Soft black fade to blend edges into black background */}
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/25 to-black/80" />
 

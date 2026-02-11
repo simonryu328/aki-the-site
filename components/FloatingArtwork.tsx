@@ -4,14 +4,14 @@ import Image from "next/image";
 import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
 
 const TOP_ARTWORKS = [
-  { src: "/artworks_for_inspiration/ufo.svg", alt: "UFO", width: 140, className: "top-24 left-[8%]" },
-  { src: "/artworks_for_inspiration/saturn.svg", alt: "Saturn", width: 128, className: "top-32 right-[12%]" },
-  { src: "/artworks_for_inspiration/meteor.svg", alt: "Meteor", width: 116, className: "top-20 right-[5%]" },
+  { src: "/artworks_for_inspiration/ufo.svg", alt: "UFO", width: 140, className: "top-24 left-[8%] w-16 sm:w-24 md:w-[140px]" },
+  { src: "/artworks_for_inspiration/saturn.svg", alt: "Saturn", width: 128, className: "top-32 right-[12%] w-14 sm:w-20 md:w-[128px]" },
+  { src: "/artworks_for_inspiration/meteor.svg", alt: "Meteor", width: 116, className: "top-20 right-[5%] w-12 sm:w-20 md:w-[116px]" },
 ];
 
 const BOTTOM_ARTWORKS = [
-  { src: "/artworks_for_inspiration/alient_friend.svg", alt: "Alien friend", width: 150, className: "bottom-32 left-[10%]" },
-  { src: "/artworks_for_inspiration/alby_the_cat.svg", alt: "Alby the cat", width: 138, className: "bottom-24 right-[8%]" },
+  { src: "/artworks_for_inspiration/alient_friend.svg", alt: "Alien friend", width: 150, className: "bottom-32 left-[10%] w-16 sm:w-24 md:w-[150px]" },
+  { src: "/artworks_for_inspiration/alby_the_cat.svg", alt: "Alby the cat", width: 138, className: "bottom-24 right-[8%] w-16 sm:w-24 md:w-[138px]" },
 ];
 
 function FloatWrap({
@@ -95,7 +95,7 @@ export function FloatingArtworkTop() {
             alt={item.alt}
             width={item.width}
             height={item.width}
-            className="opacity-90 object-contain"
+            className="opacity-90 object-contain w-full h-auto"
           />
         </FloatWrap>
       ))}
@@ -122,7 +122,7 @@ export function FloatingArtworkBottom() {
             alt={item.alt}
             width={item.width}
             height={item.width}
-            className="opacity-90 object-contain"
+            className="opacity-90 object-contain w-full h-auto"
           />
         </FloatWrapBottom>
       ))}
