@@ -27,9 +27,9 @@ export default function Navigation() {
             <a href="#story" className="text-cream-muted hover:text-cream transition-colors">
               Story
             </a>
-            <button className="px-4 py-2 border border-cream/50 text-cream rounded hover:bg-cream/10 transition-colors">
+            <a href="#waitlist" className="px-4 py-2 border border-cream/50 text-cream rounded hover:bg-cream/10 transition-colors">
               Join Waitlist
-            </button>
+            </a>
           </motion.div>
         </div>
       </div>

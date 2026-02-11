@@ -33,12 +33,12 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="flex flex-col sm:flex-row gap-4"
             >
-              <button className="px-8 py-4 border-2 border-cream text-cream rounded font-sans text-sm hover:bg-cream hover:text-black transition-colors">
+              <a href="#waitlist" className="px-8 py-4 border-2 border-cream text-cream rounded font-sans text-sm hover:bg-cream hover:text-black transition-colors text-center">
                 Join Waitlist
-              </button>
-              <button className="px-8 py-4 border border-cream/50 text-cream-muted rounded font-sans text-sm hover:border-cream hover:text-cream transition-colors">
+              </a>
+              <a href="#features" className="px-8 py-4 border border-cream/50 text-cream-muted rounded font-sans text-sm hover:border-cream hover:text-cream transition-colors text-center">
                 Learn More
-              </button>
+              </a>
             </motion.div>
           </motion.div>
 
