@@ -38,7 +38,7 @@ export default function StorySection() {
             transition={{ duration: 0.8 }}
             className="space-y-6"
           >
-            <h2 className="font-display text-4xl md:text-5xl font-normal text-cream">
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-cream">
               The story behind Aki
             </h2>
             

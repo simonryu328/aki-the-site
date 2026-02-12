@@ -78,10 +78,10 @@ function FloatWrapBottom({
 
 export function FloatingArtworkTop() {
   const { scrollYProgress } = useScroll();
-  const scrollY = useTransform(scrollYProgress, [0, 0.5, 1], [0, 60, 120]);
+  const scrollY = useTransform(scrollYProgress, [0, 0.5, 1], [0, 0, 0]);
 
   return (
-    <div className="fixed inset-0 pointer-events-none z-20" aria-hidden>
+    <div className="absolute inset-0 pointer-events-none z-20" aria-hidden>
       {TOP_ARTWORKS.map((item, i) => (
         <FloatWrap
           key={item.alt}
@@ -105,10 +105,10 @@ export function FloatingArtworkTop() {
 
 export function FloatingArtworkBottom() {
   const { scrollYProgress } = useScroll();
-  const scrollY = useTransform(scrollYProgress, [0, 0.5, 1], [0, -80, -160]);
+  const scrollY = useTransform(scrollYProgress, [0, 0.5, 1], [0, 0, 0]);
 
   return (
-    <div className="fixed inset-0 pointer-events-none z-20" aria-hidden>
+    <div className="absolute inset-0 pointer-events-none z-20" aria-hidden>
       {BOTTOM_ARTWORKS.map((item, i) => (
         <FloatWrapBottom
           key={item.alt}

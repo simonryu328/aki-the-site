@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 
 const FULL_TEXT = "Your quiet companion in a noisy universe";
-const LINE_BREAK_AT = "Your quiet companion ".length;
+const LINE_BREAK_AT = "Your quiet companion".length;
 
 export default function TypingTitle() {
   const [displayLength, setDisplayLength] = useState(0);
@@ -41,7 +41,8 @@ export default function TypingTitle() {
 
       {/* Text Content */}
       <h1
-        className="relative z-10 font-display text-5xl md:text-6xl lg:text-7xl font-normal leading-tight text-cream"
+        className="relative z-10 font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-cream tracking-tight"
+        style={{ wordSpacing: '-0.05em' }}
         aria-label={FULL_TEXT}
       >
         <span className="invisible block select-none" aria-hidden>

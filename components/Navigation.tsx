@@ -11,7 +11,7 @@ export default function Navigation() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-display text-2xl tracking-tight text-cream"
+            className="font-display text-2xl font-bold tracking-tight text-cream"
           >
             Aki
           </motion.div>
@@ -27,7 +27,7 @@ export default function Navigation() {
             <a href="#story" className="text-cream-muted hover:text-cream transition-colors">
               Story
             </a>
-            <a href="#waitlist" className="px-4 py-2 border border-cream/50 text-cream rounded hover:bg-cream/10 transition-colors">
+            <a href="#waitlist" className="px-4 py-2 border border-cream/50 text-cream rounded-lg hover:bg-cream/10 transition-colors">
               Join Waitlist
             </a>
           </motion.div>
