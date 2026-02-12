@@ -7,7 +7,7 @@ import TypingTitle from "./TypingTitle";
 export default function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden paper-texture grain-texture bg-transparent">
-      <div className="max-w-screen-2xl mx-auto px-6 sm:px-8 lg:px-12 pt-32 pb-4 relative z-10">
+      <div className="max-w-screen-2xl mx-auto px-6 sm:px-8 lg:px-12 pt-40 sm:pt-32 pb-4 relative z-10">
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -33,10 +33,10 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="flex flex-col sm:flex-row gap-4"
             >
-              <a href="#waitlist" className="px-8 py-4 border-2 border-cream text-cream rounded-lg font-sans text-sm hover:bg-cream hover:text-black transition-colors text-center">
+              <a href="#waitlist" className="px-8 py-4 border-2 border-cream text-cream rounded-lg font-sans text-sm hover:bg-cream hover:text-black transition-all duration-300 ease-in-out text-center">
                 Join Waitlist
               </a>
-              <a href="#features" className="px-8 py-4 border border-cream/50 text-cream-muted rounded-lg font-sans text-sm hover:border-cream hover:text-cream transition-colors text-center">
+              <a href="#features" className="px-8 py-4 border border-cream/50 text-cream-muted rounded-lg font-sans text-sm hover:border-cream hover:text-cream transition-all duration-300 ease-in-out text-center">
                 Learn More
               </a>
             </motion.div>

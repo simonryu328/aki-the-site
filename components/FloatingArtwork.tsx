@@ -10,8 +10,8 @@ const TOP_ARTWORKS = [
 ];
 
 const BOTTOM_ARTWORKS = [
-  { src: "/artworks_for_inspiration/alient_friend.svg", alt: "Alien friend", width: 150, className: "bottom-32 left-[10%] w-16 sm:w-24 md:w-[150px]" },
-  { src: "/artworks_for_inspiration/alby_the_cat.svg", alt: "Alby the cat", width: 138, className: "bottom-24 right-[8%] w-16 sm:w-24 md:w-[138px]" },
+  { src: "/artworks_for_inspiration/alient_friend.svg", alt: "Alien friend", width: 150, className: "bottom-48 left-[10%] w-16 sm:w-24 md:w-[150px]" },
+  { src: "/artworks_for_inspiration/alby_the_cat.svg", alt: "Alby the cat", width: 138, className: "bottom-40 right-[8%] w-16 sm:w-24 md:w-[138px]" },
 ];
 
 function FloatWrap({

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="relative border-t border-cream/10 py-12 px-6 sm:px-8 lg:px-12 paper-texture bg-transparent">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="font-display text-xl text-cream">
+          <div className="font-display text-xl font-bold text-cream">
             Aki
           </div>
           

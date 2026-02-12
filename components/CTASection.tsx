@@ -27,7 +27,7 @@ export default function CTASection() {
               href="https://tally.so/r/9qDMWV"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full px-8 py-4 border-2 border-cream text-cream rounded-lg font-sans text-sm hover:bg-cream hover:text-black transition-colors text-center"
+              className="w-full px-8 py-4 border-2 border-cream text-cream rounded-lg font-sans text-sm hover:bg-cream hover:text-black transition-all duration-300 ease-in-out text-center"
             >
               Join Waitlist
             </a>
