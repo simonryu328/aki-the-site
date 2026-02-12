@@ -18,6 +18,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Aki",
   description: "Your quiet companion in a noisy universe",
+  icons: {
+    icon: "/artworks_for_inspiration/saturn.svg",
+  },
   openGraph: {
     title: "Aki",
     description: "Your quiet companion in a noisy universe",

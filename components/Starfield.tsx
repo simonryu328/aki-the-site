@@ -11,18 +11,30 @@ function useStarfield(count: number, seed: number, sizeBias: "small" | "medium" 
       return s / 233280;
     };
     const biasRanges = {
-      small: () => [rand() * 1.5 + 0.8, rand() * 0.8 + 0.5],
-      medium: () => [rand() * 3 + 1.5, rand() * 1.5 + 0.8],
-      large: () => [rand() * 5 + 2.5, rand() * 2.5 + 1.2],
-      xlarge: () => [rand() * 8 + 4, rand() * 4 + 2],
+      small: () => {
+        const size = rand() * 0.8 + 0.4;
+        return [size, size];
+      },
+      medium: () => {
+        const size = rand() * 1.2 + 0.8;
+        return [size, size];
+      },
+      large: () => {
+        const size = rand() * 1.8 + 1.2;
+        return [size, size];
+      },
+      xlarge: () => {
+        const size = rand() * 2.5 + 1.8;
+        return [size, size];
+      },
     };
     for (let i = 0; i < count; i++) {
       const [w, h] = biasRanges[sizeBias]();
       stars.push({
         left: rand() * 100,
         top: rand() * 100,
-        w: Math.max(w, 1),
-        h: Math.max(h, 0.8),
+        w: Math.max(w, 0.4),
+        h: Math.max(h, 0.4),
         duration: rand() * 2 + 2,
         delay: rand() * 4,
       });
@@ -50,6 +62,7 @@ export default function Starfield() {
               width: `${star.w}px`,
               height: `${star.h}px`,
               background: "#f5f0e6",
+              borderRadius: "50%",
               boxShadow: "0 0 10px #f5f0e6, 0 0 20px rgba(245,240,230,0.8)",
               animationDuration: `${star.duration}s`,
               animationDelay: `${star.delay}s`,
@@ -66,6 +79,7 @@ export default function Starfield() {
               width: `${star.w}px`,
               height: `${star.h}px`,
               background: "#f5f0e6",
+              borderRadius: "50%",
               boxShadow: "0 0 14px #f5f0e6, 0 0 28px rgba(245,240,230,0.9)",
               animationDuration: `${star.duration + 1}s`,
               animationDelay: `${star.delay}s`,
@@ -82,6 +96,7 @@ export default function Starfield() {
               width: `${star.w}px`,
               height: `${star.h}px`,
               background: "#f5f0e6",
+              borderRadius: "50%",
               boxShadow: "0 0 18px #f5f0e6, 0 0 36px rgba(245,240,230,0.9)",
               animation: `twinkle ${star.duration}s ${star.delay}s infinite, drift-slow ${star.duration * 3}s ${star.delay}s infinite ease-in-out`,
             }}
@@ -97,6 +112,7 @@ export default function Starfield() {
               width: `${star.w}px`,
               height: `${star.h}px`,
               background: "#f5f0e6",
+              borderRadius: "50%",
               boxShadow: "0 0 22px #f5f0e6, 0 0 44px rgba(245,240,230,0.9)",
               animation: `twinkle ${star.duration}s ${star.delay}s infinite, drift-slow ${star.duration * 3}s ${star.delay}s infinite ease-in-out`,
             }}
