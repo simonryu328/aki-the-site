@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import { VT323, JetBrains_Mono } from "next/font/google";
+import { Space_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
-const vt323 = VT323({
-  weight: "400",
+const spaceMono = Space_Mono({
+  weight: ["400", "700"],
   subsets: ["latin"],
-  variable: "--font-vt323",
+  variable: "--font-space-mono",
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -45,7 +45,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${vt323.variable} ${jetbrainsMono.variable} font-sans antialiased bg-black text-cream`}>
+      <body className={`${spaceMono.variable} ${inter.variable} font-sans antialiased bg-black text-cream`}>
         {children}
       </body>
     </html>

@@ -15,8 +15,8 @@ const config: Config = {
         "cream-muted": "var(--cream-muted)",
       },
       fontFamily: {
-        sans: ["var(--font-jetbrains-mono)", "ui-monospace", "monospace"],
-        display: ["var(--font-vt323)", "monospace"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-space-mono)", "monospace"],
       },
       keyframes: {
         twinkle: {
